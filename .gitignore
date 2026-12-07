@@ -1,0 +1,35 @@
+# Lab defaults — private repos; keep secrets & heavy local junk out
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+.aider*
+.idea/
+.vscode/
+*.log
+.cache/
+credentials/
+*.pem
+
+
+mahabharata/.factory/
+
+# Desktop DAW / DCC project scratch (exports go into subprojects)
+_studio/**
+!_studio/**/.gitkeep
+
+# Ep 11 Blender proxies (regenerate: blender --python .../build_ep11_scene.py)
+
+# Shivaji renders (mp4) stay out of git, like mahabharata — live in OneDrive at shivaji/episodes/*/render/
+shivaji/episodes/*/render/

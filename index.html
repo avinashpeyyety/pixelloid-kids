@@ -1,0 +1,193 @@
+<!--
+  SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+  Required Notice: Copyright © 2026 Avinash Peyyety (https://avinashpeyyety.github.io/pixelloid-kids/)
+  Free for non-commercial use. Commercial use or paywalls strictly prohibited.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pixelloid Kids — interactive projects &amp; intake studio</title>
+  <meta name="author" content="Avinash Peyyety" />
+  <link rel="canonical" href="https://avinashpeyyety.github.io/pixelloid-kids/" />
+  <meta name="description" content="Pixelloid Kids: interactive browser projects for kids — Kids Grok Ara, Chocolate Dance School, and Chacha Chaudhary comic animation segments via DevBot and AnnaBot intake." />
+  <style>
+    :root {
+      --bg: #0c1020;
+      --card: rgba(255, 255, 255, 0.055);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --sky: #7dd3fc;
+      --gold: #fbbf24;
+      --coral: #fb7185;
+      --mint: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 15% 0%, rgba(125, 211, 252, 0.16), transparent 55%),
+        radial-gradient(ellipse 60% 45% at 88% 8%, rgba(251, 191, 36, 0.13), transparent 50%),
+        radial-gradient(ellipse 55% 40% at 50% 100%, rgba(251, 113, 133, 0.14), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      padding: 2.5rem 1.25rem 3rem;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .brand {
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--sky);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 4.2vw, 2.5rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.6rem;
+    }
+    .lead {
+      color: var(--muted);
+      margin-bottom: 2.2rem;
+      max-width: 46em;
+      font-size: 0.98rem;
+    }
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    a.card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      padding: 1.35rem 1.45rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      transition: border-color 0.16s, transform 0.16s, background 0.16s;
+      min-height: 11.5rem;
+    }
+    a.card:hover {
+      border-color: rgba(125, 211, 252, 0.45);
+      background: rgba(125, 211, 252, 0.09);
+      transform: translateY(-2px);
+    }
+    a.card.dance:hover {
+      border-color: rgba(251, 191, 36, 0.5);
+      background: rgba(251, 191, 36, 0.09);
+    }
+    a.card.chacha:hover {
+      border-color: rgba(251, 113, 133, 0.5);
+      background: rgba(251, 113, 133, 0.1);
+    }
+    a.card.intake:hover {
+      border-color: rgba(52, 211, 153, 0.5);
+      background: rgba(52, 211, 153, 0.09);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .card .path {
+      display: inline-block;
+      margin-top: 1rem;
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 0.74rem;
+      color: var(--sky);
+    }
+    a.card.dance .path { color: var(--gold); }
+    a.card.chacha .path { color: var(--coral); }
+    a.card.intake .path { color: var(--mint); }
+    .links-bar {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .links-bar a { color: var(--sky); text-decoration: none; }
+    .links-bar a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="brand">Pixelloid Kids</p>
+    <h1>Kids projects &amp; creative studio</h1>
+    <p class="lead">
+      Playful browser shorts, comic animations, and kids worlds — plus the feature-build
+      intake home for new kids projects requested via <strong>DevBot</strong> and <strong>AnnaBot</strong>.
+      No signup. Pick a project and play.
+    </p>
+    <div class="grid">
+      <a class="card" href="kids-grok/">
+        <div>
+          <h2>Kids · Grok Ara</h2>
+          <p>Brother, sister &amp; Grok Ara — comic dialogue with voice &amp; music.</p>
+        </div>
+        <span class="path">/pixelloid-kids/kids-grok/</span>
+      </a>
+      <a class="card dance" href="chocolate-dance/">
+        <div>
+          <h2>Chocolate Dance School</h2>
+          <p>Professor Cocoa teaches silly chocolates to dance — interactive Three.js short.</p>
+        </div>
+        <span class="path">/pixelloid-kids/chocolate-dance/</span>
+      </a>
+      <a class="card chacha" href="https://github.com/avinashpeyyety/pixelloid-kids/tree/main/chacha-chaudhary">
+        <div>
+          <h2>Chacha Chaudhary · Comic Segments</h2>
+          <p>Animated comic strip segments driven by DevBot &amp; AnnaBot feature-build intake (in build).</p>
+        </div>
+        <span class="path">chacha-chaudhary/ · intake queued</span>
+      </a>
+      <a class="card intake" href="https://github.com/avinashpeyyety/pixelloid-kids/tree/main/intake">
+        <div>
+          <h2>DevBot &amp; AnnaBot Intake</h2>
+          <p>Feature-build queue &amp; spec format for kids projects built by GrokBot.</p>
+        </div>
+        <span class="path">intake/README.md →</span>
+      </a>
+    </div>
+    <div class="links-bar">
+      <span>Source: <a href="https://github.com/avinashpeyyety/pixelloid-kids">github.com/avinashpeyyety/pixelloid-kids</a></span>
+      <span>Epic Series: <a href="https://avinashpeyyety.github.io/pixelloid/">avinashpeyyety.github.io/pixelloid</a></span>
+      <span>Cosmos 3D: <a href="https://avinashpeyyety.github.io/einstein-math/cosmos/">einstein-math/cosmos</a></span>
+    </div>
+  </div>
+
+  <footer style="margin:24px auto 10px;padding:8px 12px;text-align:center;font:500 11.5px/1.4 system-ui,sans-serif;opacity:0.72;letter-spacing:0.02em;">
+    Created by <strong>Avinash Peyyety</strong> · Free &amp; Non-Commercial
+    (<a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noreferrer" style="color:inherit;">PolyForm Noncommercial 1.0.0</a>) ·
+    Official: <a href="https://avinashpeyyety.github.io/pixelloid-kids/" style="color:inherit;">avinashpeyyety.github.io/pixelloid-kids</a>
+  </footer>
+  <script>
+    (function () {
+      var OFFICIAL = "https://avinashpeyyety.github.io/pixelloid-kids/";
+      var h = (location.hostname || "").toLowerCase();
+      var ok = !h || h === "avinashpeyyety.github.io" || h === "localhost" || h === "127.0.0.1";
+      var framed = false;
+      try { framed = window.top !== window.self; } catch (e) { framed = true; }
+      if (framed) { try { window.top.location.href = OFFICIAL; } catch (e) {} }
+      if (!ok || framed) {
+        var b = document.createElement("div");
+        b.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:99999;background:#0c1020;color:#eef2ff;font:600 12px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px;border-bottom:1px solid #7dd3fc;";
+        b.innerHTML = "Unofficial mirror or embed — the free official version of Pixelloid Kids by Avinash Peyyety is at <a href=\"" + OFFICIAL + "\" target=\"_top\" style=\"color:#7dd3fc;text-decoration:underline;\">" + OFFICIAL + "</a>";
+        document.body.prepend(b);
+      }
+    })();
+  </script>
+</body>
+</html>
