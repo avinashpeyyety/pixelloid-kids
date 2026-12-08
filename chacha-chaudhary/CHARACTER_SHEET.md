@@ -1,25 +1,24 @@
 # Chacha Chaudhary — Official Character Sheet (Pran / Diamond Comics Style)
 
-Use these exact visual locks for all **Chacha Chaudhary Comic Animation Segments** (DevBot / AnnaBot intake & GrokBot builds).
+Use these exact visual locks and the reference images in `sample-panels/` for all **Chacha Chaudhary Comic Animation Segments** (DevBot / AnnaBot intake & GrokBot builds).
 
 ## Visual Style & Voice
-- **Art:** Authentic **1980s vintage Indian Diamond Comics** newspaper-strip illustration in the hand-inked caricature style of **Pran Kumar Sharma** (`grok-imagine-image-2.0`). Slightly aged off-white newsprint paper grain, subtle halftone dots, flat matte offset-printed ink colors, lively hand-drawn black dip-pen outlines with sketchy cross-hatching in shadows. **Strictly NO glossy 3D shading or generic vector clipart.**
-- **Voice:** **Grok TTS `naksh` at `1.0x`** (`api.x.ai/v1/tts`, `voice_id: "naksh"`, `speed: 1.0`).
-- **Zero text or speech bubbles baked into images** (all speech bubbles and SFX bursts are rendered dynamically by `js/player.js`, synced to the `naksh` clip duration).
+- **Art:** Authentic **1980s vintage Indian Diamond Comics** full-bleed newsprint comic-strip illustration in the hand-inked caricature style of **Pran Kumar Sharma** (`gemini-3-pro-image-preview`, passing `assets/ep01/panel-01.jpg` + `sample-panels/` as visual reference locks). Slightly aged off-white newsprint grain, flat matte offset colors, lively black dip-pen outlines & cross-hatching. **Strictly NO border frame, NO glossy 3D shading, NO text or speech bubbles baked into images.**
+- **Voice:** **Grok TTS `naksh` at `1.0x`** (`api.x.ai/v1/tts`, `voice_id: "naksh"`, `speed: 1.0`), with speech bubbles synced to clip duration in `js/player.js`.
 
 ## Characters
 
-### 1. Sabu *(from Jupiter — CRITICAL LOCK)*
-- **Height & Build:** Towering **15-foot-tall** giant with massive, muscular wrestler shoulders, barrel chest, and huge arms — dwarfs tiny Chacha Chaudhary (Chacha barely reaches Sabu's thigh/waist).
-- **Head & Face:** **Completely BALD** smooth head (no full head of hair!), thick expressive black eyebrows, wide friendly innocent eyes (fierce glare only when angry), square jaw, and **large gold hoop earrings** (a parting gift from his mother on Jupiter).
-- **Outfit:** **BARE-CHESTED** (never wears a vest or shirt!), wearing ONLY classic **wrestling briefs/trunks** (red or dark blue with a simple belt) and **heavy tall gum-boots** (black/dark boots).
-- **Signature Gag:** *"Whenever Sabu gets angry, a volcano erupts somewhere on Jupiter / Earth!"*
+### 1. Chacha Chaudhary *(CRITICAL LOCK — see `sample-panels/Chacha-Chaudhary.jpg`)*
+- **Build:** Tiny, wiry elderly gentleman (less than one-third Sabu's height).
+- **Head & Face:** Oversized bright **red turban (*pagdi*)** with iconic **fan-shaped top knot** and **long red tail hanging down his back**; smooth cartoon face (no heavy realistic wrinkles), round button nose, huge sweeping spiky **white mustache**, small lively cartoon eyes.
+- **Outfit:** **White dress shirt**, **red necktie**, **black waistcoat**, **blue trousers**, **red sneakers/shoes**, carrying his thin **wooden walking stick**.
 
-### 2. Chacha Chaudhary
-- **Build:** Tiny, wiry, elderly Indian gentleman (less than one-third Sabu's height).
-- **Head & Face:** Bright **red turban (*safa*)**, prominent curved **white mustache**, wise twinkling eyes, knowing smile.
-- **Outfit:** Simple white kurta, bright **waistcoat/vest** (yellow or blue) with pocket watch chain, dhoti/trousers, traditional sandals, always carrying his thin **wooden walking stick**.
+### 2. Sabu *(from Jupiter — CRITICAL LOCK — see `sample-panels/54675507.jpg`, `18739565.jpg`)*
+- **Height & Build:** Towering **15-foot-tall** gentle giant dwarfing Chacha Chaudhary.
+- **Head & Face:** Smooth completely **bald** head, **classic black mustache**, warm friendly/puzzled comic expression (fierce glare only when angry), thick black eyebrows, **large gold hoop earrings**.
+- **Outfit:** **Bare-chested** muscular torso, **black wristbands** on both wrists, **wide buckled belt** over **black wrestling trunks**, and **tall brown boots**.
+- **Signature Gag:** *"Whenever Sabu gets angry, a volcano erupts on Jupiter!"*
 
 ### 3. Bini (Chachi)
-- **Build:** Stout, expressive, no-nonsense Indian housewife.
-- **Outfit:** Traditional bright **saree** (teal/pink/orange) draped neatly over her shoulder, hair in a neat bun, often holding a brass platter or her famous **rolling pin (*belan*)**.
+- **Build:** Stout, expressive Pran-comic Indian housewife.
+- **Outfit:** Flat-colored **teal cotton saree**, red bindi, grey hair in a neat bun, gold bangles, often holding her brass platter or wooden rolling pin (*belan*).
