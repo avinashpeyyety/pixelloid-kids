@@ -5,6 +5,11 @@ Use these exact visual locks and the reference images in `sample-panels/` for al
 ## Visual Style & Voice
 - **Art:** Authentic **1980s vintage Indian Diamond Comics** full-bleed newsprint comic-strip illustration in the hand-inked caricature style of **Pran Kumar Sharma** (`gemini-3-pro-image-preview`, passing `assets/ep01/panel-01.jpg` + `sample-panels/` as visual reference locks). Slightly aged off-white newsprint grain, flat matte offset colors, lively black dip-pen outlines & cross-hatching. **Strictly NO border frame, NO glossy 3D shading, NO text or speech bubbles baked into images.**
 - **Voice:** **Grok TTS `naksh` at `1.0x`** (`api.x.ai/v1/tts`, `voice_id: "naksh"`, `speed: 1.0`), with speech bubbles synced to clip duration in `js/player.js`.
+- **Mandatory Visual Continuity Gate (Hard Rule):** Before committing or pushing any Chacha Chaudhary episode, run:
+  ```bash
+  GEMINI_API_KEY=... python3 chacha-chaudhary/tools/verify_panels.py <ep>
+  ```
+  This audits every panel against [`cast-locks.json`](cast-locks.json) and the episode's `master_refs` (checking Sabu's black mustache, belt, wristbands, black trunks; Chacha's red pagdi, black waistcoat, red tie, blue trousers; recurring villain locks; and full-bleed no-border / no-text rules). **Do not ship unless every panel prints `PASS`.**
 
 ## Characters
 

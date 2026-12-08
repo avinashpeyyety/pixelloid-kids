@@ -1,0 +1,73 @@
+{
+  "style": {
+    "aesthetic": "1980s vintage Indian Diamond Comics hand-inked newsprint illustration (Pran Kumar Sharma style)",
+    "rules": [
+      "Full-bleed 16:9 edge-to-edge — NO black border frame, NO white outer margin",
+      "Strictly NO text, NO speech bubbles, NO letters anywhere in the image",
+      "Flat matte offset colors with fine black dip-pen cross-hatching on warm newsprint"
+    ]
+  },
+  "characters": {
+    "chacha": {
+      "name": "Chacha Chaudhary",
+      "must_have": [
+        "Oversized bright red turban (pagdi) with fan-shaped top knot and red tail",
+        "Spiky white mustache and smooth cartoon face",
+        "White shirt, red necktie, black waistcoat, blue trousers, red sneakers"
+      ],
+      "must_not_have": [
+        "Dhoti or kurta instead of black waistcoat + blue trousers",
+        "Heavy realistic facial wrinkles"
+      ]
+    },
+    "sabu": {
+      "name": "Sabu",
+      "must_have": [
+        "Completely smooth bald head (no hair)",
+        "Classic thick black mustache (NEVER clean-shaven)",
+        "Large gold hoop earrings",
+        "Bare muscular chest with black wristbands on both wrists",
+        "Wide brown buckled belt over black wrestling trunks and tall brown boots"
+      ],
+      "must_not_have": [
+        "Missing mustache / clean-shaven upper lip",
+        "Vest or shirt covering chest",
+        "Missing belt or red trunks instead of black trunks"
+      ]
+    },
+    "chachi": {
+      "name": "Bini (Chachi)",
+      "must_have": [
+        "Teal cotton saree, red bindi, grey hair in a neat bun, gold bangles"
+      ],
+      "must_not_have": [
+        "Different saree color"
+      ]
+    },
+    "chatur": {
+      "name": "Chatur-Chor",
+      "must_have": [
+        "Folded beige cloth turban",
+        "Black-and-white horizontal striped shirt and dark blue trousers",
+        "Thin curled black mustache with CLEAN-SHAVEN chin and cheeks"
+      ],
+      "must_not_have": [
+        "Beard or stubble on chin/cheeks",
+        "Vertical striped kurta or missing turban"
+      ]
+    }
+  },
+  "episodes": {
+    "ep01": {
+      "master_refs": ["assets/ep01/panel-01.jpg", "assets/ep01/panel-03.jpg"],
+      "panels": {
+        "panel-01.jpg": ["chacha", "sabu", "chachi"],
+        "panel-02.jpg": ["chacha", "sabu"],
+        "panel-03.jpg": ["sabu", "chatur"],
+        "panel-04.jpg": ["chacha", "sabu"],
+        "panel-05.jpg": ["chacha", "sabu", "chatur"],
+        "panel-06.jpg": ["chacha", "sabu", "chachi", "chatur"]
+      }
+    }
+  }
+}
