@@ -1,7 +1,7 @@
 # Feature Build Request — Chacha Chaudhary Comic Animation Segments
 
 - **Source:** `DevBot` & `AnnaBot`
-- **Status:** `queued`
+- **Status:** `shipped`
 - **Target Path:** `chacha-chaudhary/`
 - **Age Group / Audience:** Kids & Family
 - **Date:** 2026-12-07

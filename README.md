@@ -14,7 +14,7 @@ Public monorepo for kids interactive browser projects, playful shorts, and the *
 |---------|------|------|-------|
 | **Kids · Grok Ara** | [`kids-grok/`](kids-grok/) | […/pixelloid-kids/kids-grok/](https://avinashpeyyety.github.io/pixelloid-kids/kids-grok/) | Brother, sister & Grok Ara comic dialogue with voice & music |
 | **Chocolate Dance School** | [`chocolate-dance/`](chocolate-dance/) | […/pixelloid-kids/chocolate-dance/](https://avinashpeyyety.github.io/pixelloid-kids/chocolate-dance/) | Professor Cocoa Three.js dance short |
-| **Chacha Chaudhary · Comic Segments** | [`chacha-chaudhary/`](chacha-chaudhary/) | *(intake queued)* | Animated comic strip segments built via DevBot & AnnaBot feature-build intake |
+| **Chacha Chaudhary · Comic Segments** | [`chacha-chaudhary/`](chacha-chaudhary/) | […/pixelloid-kids/chacha-chaudhary/](https://avinashpeyyety.github.io/pixelloid-kids/chacha-chaudhary/) | Ep 01 *The Case of the Vanishing Ladoos!* — DevBot & AnnaBot intake |
 
 ## DevBot & AnnaBot Feature-Build Intake
 
