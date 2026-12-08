@@ -12,7 +12,7 @@
       "durationSec": 7.5,
       "sfxLabel": "GASP!",
       "sfxType": "gasp",
-      "caption": "Morning in the courtyard — Bini's festival tray of twenty golden besan ladoos has vanished!",
+      "caption": "Morning in the courtyard \u2014 Bini's festival tray of twenty golden besan ladoos has vanished!",
       "bubbles": [
         {
           "speaker": "Chachi",
@@ -26,7 +26,8 @@
           "position": "left",
           "text": "Do not worry, Bini! No sweet thief can outrun a sharp eye."
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-00.mp3"
     },
     {
       "id": 2,
@@ -50,7 +51,8 @@
           "position": "right",
           "text": "He even dropped a pistachio, Chachaji! Let us follow!"
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-01.mp3"
     },
     {
       "id": 3,
@@ -60,13 +62,13 @@
       "durationSec": 8.0,
       "sfxLabel": "POOF!",
       "sfxType": "poof",
-      "caption": "Behind the banyan tree, goofy Chatur-Chor tries to pedal away — and Sabu's eyebrows begin to twitch!",
+      "caption": "Behind the banyan tree, goofy Chatur-Chor tries to pedal away \u2014 and Sabu's eyebrows begin to twitch!",
       "bubbles": [
         {
           "speaker": "Chatur-Chor",
           "role": "thief",
           "position": "left",
-          "text": "Hehe! Twenty golden ladoos — fastest getaway in town!"
+          "text": "Hehe! Twenty golden ladoos \u2014 fastest getaway in town!"
         },
         {
           "speaker": "Sabu",
@@ -74,7 +76,8 @@
           "position": "right",
           "text": "Hmph! Whenever I get angry, a volcano erupts on Jupiter!"
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-02.mp3"
     },
     {
       "id": 4,
@@ -90,9 +93,10 @@
           "speaker": "Chacha Chaudhary",
           "role": "chacha",
           "position": "center",
-          "text": "Easy, Sabu! Save Jupiter's volcanoes — stand by the haystack and open your hands!"
+          "text": "Easy, Sabu! Save Jupiter's volcanoes \u2014 stand by the haystack and open your hands!"
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-03.mp3"
     },
     {
       "id": 5,
@@ -102,13 +106,13 @@
       "durationSec": 7.5,
       "sfxLabel": "BOING!",
       "sfxType": "boing",
-      "caption": "One clever tug on the rope — the bicycle bounces onto the soft hay and the ladoos fly straight to Sabu!",
+      "caption": "One clever tug on the rope \u2014 the bicycle bounces onto the soft hay and the ladoos fly straight to Sabu!",
       "bubbles": [
         {
           "speaker": "Chatur-Chor",
           "role": "thief",
           "position": "left",
-          "text": "Whoa-oa-oa! Soft landing… hey, where did my sack go?!"
+          "text": "Whoa-oa-oa! Soft landing\u2026 hey, where did my sack go?!"
         },
         {
           "speaker": "Sabu",
@@ -116,7 +120,8 @@
           "position": "right",
           "text": "Caught every single ladoo, Chachaji! Not even one squished!"
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-04.mp3"
     },
     {
       "id": 6,
@@ -132,7 +137,7 @@
           "speaker": "Chachi",
           "role": "chachi",
           "position": "right",
-          "text": "If you were hungry, you only had to ask! Here — take one warm ladoo."
+          "text": "If you were hungry, you only had to ask! Here \u2014 take one warm ladoo."
         },
         {
           "speaker": "Chacha Chaudhary",
@@ -140,7 +145,8 @@
           "position": "left",
           "text": "Kindness and a quick brain beat every trick in the book!"
         }
-      ]
+      ],
+      "audio": "assets/ep01/audio/orion-05.mp3"
     }
   ]
 }

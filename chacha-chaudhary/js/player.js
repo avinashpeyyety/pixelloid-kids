@@ -30,6 +30,8 @@
   let panelTimer = null;
   let bubbleTimers = [];
   let audioCtx = null;
+  const voiceAudio = new Audio();
+  voiceAudio.preload = "auto";
 
   function ensureAudio() {
     if (!audioCtx) {
@@ -81,14 +83,34 @@
   }
 
   function stopSpeech() {
+    voiceAudio.pause();
+    voiceAudio.onended = null;
+    try { voiceAudio.currentTime = 0; } catch (_) {}
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
   }
 
-  function speakPanel(panel) {
+  function speakPanel(panel, onDone) {
     stopSpeech();
-    if (!voiceEnabled || !("speechSynthesis" in window)) return;
+    if (!voiceEnabled) {
+      if (onDone) onDone(false);
+      return;
+    }
+    if (panel.audio) {
+      voiceAudio.src = panel.audio;
+      voiceAudio.onended = () => {
+        if (onDone) onDone(true);
+      };
+      voiceAudio.play().catch(() => {
+        if (onDone) onDone(false);
+      });
+      return;
+    }
+    if (!("speechSynthesis" in window)) {
+      if (onDone) onDone(false);
+      return;
+    }
     const lines = [];
     if (panel.caption) lines.push(panel.caption);
     (panel.bubbles || []).forEach((b) => {
@@ -98,6 +120,7 @@
     utter.rate = 1.02;
     utter.pitch = 1.05;
     window.speechSynthesis.speak(utter);
+    if (onDone) onDone(false);
   }
 
   function clearTimers() {
@@ -178,23 +201,32 @@
     });
 
     playComicSfx(panel.sfxType);
-    if (autoAdvance) {
-      speakPanel(panel);
-    }
-
     renderDots();
 
+    const advanceNext = () => {
+      if (!isPlaying) return;
+      if (panelIndex < episode.panels.length - 1) {
+        showPanel(panelIndex + 1, true);
+      } else {
+        isPlaying = false;
+        updatePlayButton();
+      }
+    };
+
     if (autoAdvance) {
-      const durationMs = (panel.durationSec || 7.5) * 1000;
-      panelTimer = setTimeout(() => {
-        if (!isPlaying) return;
-        if (panelIndex < episode.panels.length - 1) {
-          showPanel(panelIndex + 1, true);
-        } else {
-          isPlaying = false;
-          updatePlayButton();
-        }
-      }, durationMs);
+      if (voiceEnabled && panel.audio) {
+        speakPanel(panel, (usedAudio) => {
+          if (!isPlaying) return;
+          if (usedAudio) {
+            panelTimer = setTimeout(advanceNext, 900);
+          } else {
+            panelTimer = setTimeout(advanceNext, (panel.durationSec || 7.5) * 1000);
+          }
+        });
+      } else {
+        speakPanel(panel);
+        panelTimer = setTimeout(advanceNext, (panel.durationSec || 7.5) * 1000);
+      }
     }
   }
 
