@@ -1,0 +1,498 @@
+:root {
+  --paper: #fff7df;
+  --paper-deep: #f8e7b7;
+  --ink: #141b2d;
+  --turban: #d62828;
+  --gold: #f7b801;
+  --teal: #0f9d9a;
+  --sky: #38bdf8;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Fredoka", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(rgba(20, 27, 45, 0.08) 1.25px, transparent 1.25px),
+    linear-gradient(180deg, #fff9e8 0%, #fcecc3 100%);
+  background-size: 16px 16px, 100% 100%;
+  padding: 1.25rem 1rem 2.25rem;
+}
+
+.comic-shell {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.masthead-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.back-pill {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.38rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+
+.back-pill:hover {
+  transform: translate(-1px, -1px);
+  background: var(--gold);
+}
+
+.kicker {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: var(--turban);
+}
+
+h1 {
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(2rem, 4.8vw, 3rem);
+  letter-spacing: 0.05em;
+  line-height: 1;
+  color: var(--turban);
+  text-shadow: 3px 3px 0 var(--gold), 5px 5px 0 var(--ink);
+}
+
+.masthead-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ep-picker-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ep-picker {
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 10px;
+  padding: 0.42rem 0.75rem;
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+}
+
+.stage-card {
+  background: var(--white);
+  border: 3.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 8px 8px 0 var(--ink);
+  overflow: hidden;
+}
+
+.stage-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.1rem;
+  background: var(--gold);
+  border-bottom: 3px solid var(--ink);
+}
+
+.ep-badge {
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  background: var(--turban);
+  color: var(--white);
+  padding: 0.2rem 0.65rem;
+  border: 2.5px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.ep-title {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  font-weight: 700;
+  flex: 1;
+}
+
+.panel-counter {
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+}
+
+.comic-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1c2438;
+  overflow: hidden;
+  border-bottom: 3px solid var(--ink);
+}
+
+.panel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.panel-img.motion-zoom-in {
+  animation: zoomIn 7.5s ease-out forwards;
+}
+
+.panel-img.motion-zoom-out {
+  animation: zoomOut 7.5s ease-out forwards;
+}
+
+.panel-img.motion-pan-right {
+  animation: panRight 7.5s ease-in-out forwards;
+}
+
+.panel-img.motion-pan-left {
+  animation: panLeft 7.5s ease-in-out forwards;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(1); }
+  to { transform: scale(1.09); }
+}
+
+@keyframes zoomOut {
+  from { transform: scale(1.1); }
+  to { transform: scale(1.01); }
+}
+
+@keyframes panRight {
+  from { transform: scale(1.08) translateX(-2.5%); }
+  to { transform: scale(1.08) translateX(2.5%); }
+}
+
+@keyframes panLeft {
+  from { transform: scale(1.08) translateX(2.5%); }
+  to { transform: scale(1.08) translateX(-2.5%); }
+}
+
+.halftone-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(20, 27, 45, 0.1) 1px, transparent 1px);
+  background-size: 6px 6px;
+  opacity: 0.22;
+}
+
+.sfx-burst {
+  position: absolute;
+  top: 12%;
+  right: 5%;
+  z-index: 4;
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(1.5rem, 3.8vw, 2.5rem);
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: var(--turban);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 0.25rem 0.9rem;
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: rotate(-7deg);
+  animation: popBurst 0.4s cubic-bezier(0.2, 1.5, 0.4, 1) forwards;
+}
+
+.sfx-burst.hidden {
+  display: none;
+}
+
+@keyframes popBurst {
+  0% { transform: scale(0.2) rotate(-18deg); opacity: 0; }
+  100% { transform: scale(1) rotate(-7deg); opacity: 1; }
+}
+
+.bubbles-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.speech-bubble {
+  max-width: min(74%, 430px);
+  background: rgba(255, 255, 255, 0.96);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  padding: 0.65rem 0.95rem;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: "Comic Neue", "Fredoka", sans-serif;
+  font-size: clamp(0.9rem, 1.9vw, 1.12rem);
+  line-height: 1.32;
+  opacity: 0;
+  transform: translateY(12px) scale(0.92);
+  transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.speech-bubble.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.speech-bubble.pos-left { align-self: flex-start; }
+.speech-bubble.pos-right { align-self: flex-end; }
+.speech-bubble.pos-center { align-self: center; }
+
+.speaker-tag {
+  display: inline-block;
+  font-family: "Fredoka", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  margin-bottom: 0.25rem;
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.speaker-tag.chacha { background: var(--turban); color: var(--white); }
+.speaker-tag.sabu { background: var(--gold); color: var(--ink); }
+.speaker-tag.chachi { background: var(--teal); color: var(--white); }
+.speaker-tag.thief { background: #334155; color: var(--white); }
+
+.tap-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  border: 0;
+  background: rgba(20, 27, 45, 0.48);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.tap-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.play-medallion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--gold);
+  color: var(--ink);
+  border: 3.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.8rem 1.6rem;
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(1.3rem, 3vw, 1.85rem);
+  letter-spacing: 0.06em;
+  box-shadow: 6px 6px 0 var(--ink);
+  transition: transform 0.14s ease;
+}
+
+.tap-overlay:hover .play-medallion {
+  transform: scale(1.05);
+}
+
+.caption-bar {
+  padding: 0.72rem 1.1rem;
+  background: #fff4cc;
+  border-bottom: 2.5px solid var(--ink);
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.progress-track {
+  height: 7px;
+  background: #e2e8f0;
+  border-bottom: 2px solid var(--ink);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--turban);
+  transition: width 0.25s linear;
+}
+
+.controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--white);
+}
+
+.controls-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.comic-btn {
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2.5px solid var(--ink);
+  border-radius: 10px;
+  padding: 0.5rem 0.9rem;
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.12s ease;
+}
+
+.comic-btn:hover {
+  transform: translate(-1px, -1px);
+  background: var(--gold);
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.comic-btn.primary {
+  background: var(--turban);
+  color: var(--white);
+}
+
+.comic-btn.primary:hover {
+  background: #ef4444;
+}
+
+.comic-btn.toggle.active {
+  background: #bbf7d0;
+}
+
+.panel-dots {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0 1rem 0.95rem;
+}
+
+.panel-dot {
+  width: 34px;
+  height: 30px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--paper);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.panel-dot.active {
+  background: var(--turban);
+  color: var(--white);
+}
+
+.cast-strip {
+  margin-top: 1.1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.65rem;
+}
+
+.cast-pill {
+  background: var(--white);
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.86rem;
+  box-shadow: 3px 3px 0 var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  flex-shrink: 0;
+}
+
+.dot.red { background: var(--turban); }
+.dot.gold { background: var(--gold); }
+.dot.teal { background: var(--teal); }
+.dot.ink { background: #334155; }
+
+.comic-footer {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+.comic-footer a {
+  color: var(--turban);
+  font-weight: 700;
+}
+
+kbd {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 5px;
+  background: var(--white);
+  font-family: ui-monospace, monospace;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 640px) {
+  .speech-bubble { max-width: 92%; padding: 0.5rem 0.7rem; }
+  .controls-bar { justify-content: center; }
+}

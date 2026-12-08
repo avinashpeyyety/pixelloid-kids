@@ -1,0 +1,152 @@
+{
+  "id": "01",
+  "badge": "EP 01",
+  "title": "The Case of the Vanishing Ladoos!",
+  "tagline": "Chacha Chaudhary's brain works faster than a computer!",
+  "panels": [
+    {
+      "id": 1,
+      "image": "assets/ep01/panel-01.jpg",
+      "alt": "Sunny Indian courtyard where Chachi holds an empty brass tray of ladoos while Chacha Chaudhary and Sabu look on.",
+      "motion": "zoom-in",
+      "durationSec": 7.5,
+      "sfxLabel": "GASP!",
+      "sfxType": "gasp",
+      "caption": "Morning in the courtyard \u2014 Bini's festival tray of twenty golden besan ladoos has vanished!",
+      "bubbles": [
+        {
+          "speaker": "Chachi",
+          "role": "chachi",
+          "position": "right",
+          "text": "Hai Ram! My whole platter of golden ladoos disappeared in two minutes!"
+        },
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "Do not worry, Bini! No sweet thief can outrun a sharp eye."
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-00.mp3"
+    },
+    {
+      "id": 2,
+      "image": "assets/ep01/panel-02.jpg",
+      "alt": "Chacha Chaudhary examines yellow besan crumbs and footprints with a magnifying glass beside Sabu.",
+      "motion": "pan-right",
+      "durationSec": 7.5,
+      "sfxLabel": "AHA!",
+      "sfxType": "clue",
+      "caption": "Chacha spots a glittering trail of besan crumbs leading straight toward the old banyan lane.",
+      "bubbles": [
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "Aha! Saffron crumbs and squeaky bicycle tracks heading for the banyan tree!"
+        },
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "right",
+          "text": "He even dropped a pistachio, Chachaji! Let us follow!"
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-01.mp3"
+    },
+    {
+      "id": 3,
+      "image": "assets/ep01/panel-03.jpg",
+      "alt": "Goofy striped-shirt burglar balances a sack of ladoos on a wobbly bicycle while Sabu spots him and a tiny Jupiter volcano puffs.",
+      "motion": "zoom-out",
+      "durationSec": 8.0,
+      "sfxLabel": "POOF!",
+      "sfxType": "poof",
+      "caption": "Behind the banyan tree, goofy Chatur-Chor tries to pedal away \u2014 and Sabu's eyebrows begin to twitch!",
+      "bubbles": [
+        {
+          "speaker": "Chatur-Chor",
+          "role": "thief",
+          "position": "left",
+          "text": "Hehe! Twenty golden ladoos \u2014 fastest getaway in town!"
+        },
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "right",
+          "text": "Hmph! Whenever I get angry, a volcano erupts on Jupiter!"
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-02.mp3"
+    },
+    {
+      "id": 4,
+      "image": "assets/ep01/panel-04.jpg",
+      "alt": "Chacha Chaudhary taps his forehead with golden comic sparks radiating around his red turban.",
+      "motion": "zoom-in",
+      "durationSec": 7.0,
+      "sfxLabel": "ZING!",
+      "sfxType": "zing",
+      "caption": "Chacha Chaudhary's brain works faster than a computer! He spots a clothesline rope and a soft haystack ahead.",
+      "bubbles": [
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "center",
+          "text": "Easy, Sabu! Save Jupiter's volcanoes \u2014 stand by the haystack and open your hands!"
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-03.mp3"
+    },
+    {
+      "id": 5,
+      "image": "assets/ep01/panel-05.jpg",
+      "alt": "Chacha tugs the clothesline rope, the thief bounces harmlessly into a soft haystack, and the ladoo sack arcs right into Sabu's hands.",
+      "motion": "pan-left",
+      "durationSec": 7.5,
+      "sfxLabel": "BOING!",
+      "sfxType": "boing",
+      "caption": "One clever tug on the rope \u2014 the bicycle bounces onto the soft hay and the ladoos fly straight to Sabu!",
+      "bubbles": [
+        {
+          "speaker": "Chatur-Chor",
+          "role": "thief",
+          "position": "left",
+          "text": "Whoa-oa-oa! Soft landing\u2026 hey, where did my sack go?!"
+        },
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "right",
+          "text": "Caught every single ladoo, Chachaji! Not even one squished!"
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-04.mp3"
+    },
+    {
+      "id": 6,
+      "image": "assets/ep01/panel-06.jpg",
+      "alt": "Everyone laughs happily in the courtyard sharing golden ladoos, including the sheepish burglar.",
+      "motion": "zoom-out",
+      "durationSec": 8.0,
+      "sfxLabel": "YUM!",
+      "sfxType": "yay",
+      "caption": "Case closed! Even Chatur-Chor says sorry and earns one golden ladoo for promising to ask nicely next time.",
+      "bubbles": [
+        {
+          "speaker": "Chachi",
+          "role": "chachi",
+          "position": "right",
+          "text": "If you were hungry, you only had to ask! Here \u2014 take one warm ladoo."
+        },
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "Kindness and a quick brain beat every trick in the book!"
+        }
+      ],
+      "audio": "assets/ep01/audio/orion-05.mp3"
+    }
+  ]
+}

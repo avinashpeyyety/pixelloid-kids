@@ -1,0 +1,95 @@
+<!--
+  SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+  Required Notice: Copyright © 2026 Avinash Peyyety (https://avinashpeyyety.github.io/pixelloid-kids/chacha-chaudhary/)
+  Free for non-commercial use. Commercial use or paywalls strictly prohibited.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chacha Chaudhary · Comic Animation Segments</title>
+  <meta name="author" content="Avinash Peyyety" />
+  <meta name="description" content="Animated Chacha Chaudhary comic-strip segments for kids — built via DevBot & AnnaBot intake on Pixelloid Kids." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="comic-shell">
+    <header class="masthead">
+      <div class="masthead-left">
+        <a class="back-pill" href="../">← Pixelloid Kids</a>
+        <div class="title-lockup">
+          <span class="kicker">DEVBOT &amp; ANNABOT INTAKE · COMIC SEGMENTS</span>
+          <h1>Chacha Chaudhary</h1>
+        </div>
+      </div>
+      <div class="masthead-right">
+        <label class="ep-picker-label" for="epSelect">Segment</label>
+        <select id="epSelect" class="ep-picker" aria-label="Choose comic segment"></select>
+      </div>
+    </header>
+
+    <main class="stage-card">
+      <div class="stage-banner">
+        <span id="epBadge" class="ep-badge">EP 01</span>
+        <h2 id="epTitle" class="ep-title">Loading comic…</h2>
+        <span id="panelCounter" class="panel-counter">Panel 1 / 6</span>
+      </div>
+
+      <div id="comicStage" class="comic-stage" role="region" aria-label="Animated comic stage">
+        <img id="panelImg" class="panel-img" src="" alt="" />
+        <div class="halftone-overlay" aria-hidden="true"></div>
+        <div id="sfxBurst" class="sfx-burst hidden" aria-hidden="true"></div>
+        <div id="bubblesLayer" class="bubbles-layer" aria-live="polite"></div>
+
+        <button id="tapOverlay" class="tap-overlay" type="button" aria-label="Play comic segment">
+          <span class="play-medallion">
+            <span class="play-icon">▶</span>
+            <span class="play-label">Play Episode 01!</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="caption-bar">
+        <span id="captionText" class="caption-text">Tap Play to start the comic segment!</span>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="controls-group">
+          <button id="btnPrev" class="comic-btn" type="button" title="Previous panel (←)">◀ Prev</button>
+          <button id="btnPlay" class="comic-btn primary" type="button" title="Play / Pause (Space)">▶ Play</button>
+          <button id="btnNext" class="comic-btn" type="button" title="Next panel (→)">Next ▶</button>
+          <button id="btnReplay" class="comic-btn" type="button" title="Replay from start (R)">↻ Replay</button>
+        </div>
+        <div class="controls-group">
+          <button id="btnSfx" class="comic-btn toggle active" type="button" aria-pressed="true">🔊 SFX &amp; Music</button>
+          <button id="btnVoice" class="comic-btn toggle active" type="button" aria-pressed="true">🗣️ Read Aloud</button>
+        </div>
+      </div>
+
+      <div id="panelDots" class="panel-dots" aria-label="Jump to panel"></div>
+    </main>
+
+    <section class="cast-strip" aria-label="Starring">
+      <div class="cast-pill"><span class="dot red"></span><strong>Chacha Chaudhary</strong> — Brain faster than a computer!</div>
+      <div class="cast-pill"><span class="dot gold"></span><strong>Sabu</strong> — Gentle giant from Jupiter</div>
+      <div class="cast-pill"><span class="dot teal"></span><strong>Bini (Chachi)</strong> — Master of golden ladoos</div>
+      <div class="cast-pill"><span class="dot ink"></span><strong>Chatur-Chor</strong> — Goofy ladoo rascal</div>
+    </section>
+
+    <footer class="comic-footer">
+      <span>Keyboard: <kbd>Space</kbd> Play/Pause · <kbd>←</kbd>/<kbd>→</kbd> Panels · <kbd>R</kbd> Replay</span>
+      <span>PolyForm Noncommercial 1.0.0 · <a href="../">Pixelloid Kids</a></span>
+    </footer>
+  </div>
+
+  <script src="js/player.js"></script>
+</body>
+</html>
