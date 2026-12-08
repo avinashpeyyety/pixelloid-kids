@@ -178,9 +178,10 @@
       el.sfxBurst.classList.add("hidden");
     }
 
-    // Speech bubbles staggered pop-in
+    // Speech bubbles staggered pop-in (synced to audio length when playing voice)
     el.bubblesLayer.innerHTML = "";
-    (panel.bubbles || []).forEach((b, i) => {
+    const bubbles = panel.bubbles || [];
+    const bubbleEls = bubbles.map((b, i) => {
       const div = document.createElement("div");
       div.className = `speech-bubble pos-${b.position || (i % 2 === 0 ? "left" : "right")}`;
       const tag = document.createElement("div");
@@ -191,14 +192,37 @@
       div.appendChild(tag);
       div.appendChild(p);
       el.bubblesLayer.appendChild(div);
-
-      const delay = 350 + i * 1150;
-      const t = setTimeout(() => {
-        div.classList.add("visible");
-        playTone(620 + i * 90, 0.08, "sine", 0.06);
-      }, delay);
-      bubbleTimers.push(t);
+      return div;
     });
+
+    const scheduleBubbles = (totalMs) => {
+      bubbleTimers.forEach((t) => clearTimeout(t));
+      bubbleTimers = [];
+      const captionWords = (panel.caption || "").split(/\s+/).filter(Boolean).length;
+      const bubbleWords = bubbles.map((b) => (b.text || "").split(/\s+/).filter(Boolean).length + 2);
+      const allWords = Math.max(1, captionWords + bubbleWords.reduce((a, c) => a + c, 0));
+      let acc = captionWords;
+      bubbleEls.forEach((div, i) => {
+        const delay = autoAdvance
+          ? Math.max(400, Math.round((acc / allWords) * totalMs))
+          : 250 + i * 500;
+        acc += bubbleWords[i];
+        const t = setTimeout(() => {
+          div.classList.add("visible");
+          playTone(620 + i * 90, 0.08, "sine", 0.05);
+        }, delay);
+        bubbleTimers.push(t);
+      });
+    };
+
+    scheduleBubbles((panel.durationSec || 7.5) * 1000);
+    if (autoAdvance && voiceEnabled && panel.audio) {
+      voiceAudio.onloadedmetadata = () => {
+        if (voiceAudio.duration && isFinite(voiceAudio.duration)) {
+          scheduleBubbles(voiceAudio.duration * 1000);
+        }
+      };
+    }
 
     playComicSfx(panel.sfxType);
     renderDots();
