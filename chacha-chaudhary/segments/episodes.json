@@ -5,5 +5,12 @@
     "title": "The Case of the Vanishing Ladoos!",
     "file": "segments/ep01-vanishing-ladoos.json",
     "source": "DevBot & AnnaBot Intake"
+  },
+  {
+    "id": "02",
+    "badge": "EP 02",
+    "title": "The Great Flying Mango Mystery!",
+    "file": "segments/ep02-flying-mango.json",
+    "source": "DevBot & AnnaBot Intake"
   }
 ]

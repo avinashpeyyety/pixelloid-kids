@@ -38,7 +38,7 @@ def audit_panel(ep_name: str, panel_path: Path, expected_chars: list[str], ref_p
         "You are a comic-book continuity supervisor auditing ONLY the TARGET PANEL TO AUDIT against the concrete rules below.\n\n"
         f"STYLE RULES: {style_rules}\n\n"
         "CHARACTER LOCKS EXPECTED IN TARGET PANEL:\n"
-        + "\n".join(char_rules)
+        + ("\n".join(char_rules) if char_rules else "(None — no main cast characters are required in this scene; audit ONLY STYLE RULES.)")
         + "\n\nIMPORTANT: Only fail a panel for concrete, objective violations of MUST HAVE or MUST NOT HAVE items above "
         "(e.g. Sabu missing his black mustache, Sabu missing his belt/wristbands/black trunks, Chatur having a beard or wrong shirt, "
         "Chacha wearing wrong clothes, outer black border frame, or baked-in text/speech bubbles). "

@@ -68,6 +68,17 @@
         "panel-05.jpg": ["chacha", "sabu", "chatur"],
         "panel-06.jpg": ["chacha", "sabu", "chachi", "chatur"]
       }
+    },
+    "ep02": {
+      "master_refs": ["assets/ep01/panel-01.jpg"],
+      "panels": {
+        "panel-01.jpg": ["chacha", "sabu", "chachi"],
+        "panel-02.jpg": ["chacha", "sabu"],
+        "panel-03.jpg": [],
+        "panel-04.jpg": ["chacha"],
+        "panel-05.jpg": ["sabu"],
+        "panel-06.jpg": ["chacha", "sabu", "chachi"]
+      }
     }
   }
 }

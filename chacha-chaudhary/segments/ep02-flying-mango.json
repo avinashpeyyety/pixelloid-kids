@@ -1,0 +1,145 @@
+{
+  "id": "02",
+  "badge": "EP 02",
+  "title": "The Great Flying Mango Mystery!",
+  "tagline": "Chacha Chaudhary's brain works faster than a computer!",
+  "voice": {
+    "provider": "grok-tts",
+    "voice_id": "naksh",
+    "speed": 1.0
+  },
+  "panels": [
+    {
+      "id": 1,
+      "image": "assets/ep02/panel-01.jpg",
+      "alt": "In the sunlit courtyard, a golden mango floats mysteriously up from Chachi's basket while Chacha Chaudhary looks closely and Sabu stares in amazement.",
+      "motion": "zoom-in",
+      "durationSec": 8.0,
+      "sfxLabel": "WHOA!",
+      "sfxType": "gasp",
+      "caption": "Summer morning on the veranda — one of Chachi's prize golden mangoes suddenly lifts straight into the sky!",
+      "bubbles": [
+        {
+          "speaker": "Chachi",
+          "role": "chachi",
+          "position": "right",
+          "text": "Arre! Did my mangoes just grow invisible wings?!"
+        },
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "left",
+          "text": "Magic mangoes, Chachaji?! Even on Jupiter mangoes stay in the bowl!"
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-00.mp3"
+    },
+    {
+      "id": 2,
+      "image": "assets/ep02/panel-02.jpg",
+      "alt": "Sabu leaps high to catch the rising mango while Chacha Chaudhary points at a thin silver kite string glinting in the sun.",
+      "motion": "pan-right",
+      "durationSec": 8.0,
+      "sfxLabel": "AHA!",
+      "sfxType": "clue",
+      "caption": "Sabu leaps for the floating fruit, while Chacha spots a shiny silver kite string glinting above the brick wall!",
+      "bubbles": [
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "Not magic, Sabu! Look up — someone is fishing for mangoes with a kite string!"
+        },
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "right",
+          "text": "Ooh! Whoever is pulling that string is about to meet Jupiter's finest!"
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-01.mp3"
+    },
+    {
+      "id": 3,
+      "image": "assets/ep02/panel-03.jpg",
+      "alt": "Three cheeky brown monkeys on the terracotta rooftop giggle as they wind a wooden kite spool to reel up the mango.",
+      "motion": "zoom-out",
+      "durationSec": 7.5,
+      "sfxLabel": "HEHE!",
+      "sfxType": "poof",
+      "caption": "High on the terracotta roof tiles, three cheeky monkeys are giggling and cranking a wooden kite spool!",
+      "bubbles": [
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "Aha! Rooftop fishermen with tails! No need to wake a volcano, Sabu."
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-02.mp3"
+    },
+    {
+      "id": 4,
+      "image": "assets/ep02/panel-04.jpg",
+      "alt": "Chacha Chaudhary taps his red turban with golden comic lightning sparks while holding a bright squeaky rubber toy mango.",
+      "motion": "zoom-in",
+      "durationSec": 7.5,
+      "sfxLabel": "ZING!",
+      "sfxType": "zing",
+      "caption": "Chacha Chaudhary's brain works faster than a computer! He spots a squeaky yellow rubber toy mango on the veranda.",
+      "bubbles": [
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "center",
+          "text": "When they drop the hook again, let us give them a surprise that squeaks!"
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-03.mp3"
+    },
+    {
+      "id": 5,
+      "image": "assets/ep02/panel-05.jpg",
+      "alt": "On the rooftop, the lead monkey bites the squeaky rubber mango and leaps in comical surprise as the other two monkeys drop the kite spool.",
+      "motion": "pan-left",
+      "durationSec": 8.0,
+      "sfxLabel": "SQUEAK!",
+      "sfxType": "boing",
+      "caption": "The lead monkey reels up the rubber decoy and takes a big bite — SQUEAK! All three monkeys leap in comical surprise!",
+      "bubbles": [
+        {
+          "speaker": "Sabu",
+          "role": "sabu",
+          "position": "right",
+          "text": "Ha ha! Look at them bounce! Chachaji's rubber mango beat the whole gang!"
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-04.mp3"
+    },
+    {
+      "id": 6,
+      "image": "assets/ep02/panel-06.jpg",
+      "alt": "In the sunny courtyard, Chacha Chaudhary, Chachi, and Sabu laugh sharing golden mangoes while the three monkeys sit politely on the brick wall eating bananas.",
+      "motion": "zoom-out",
+      "durationSec": 8.0,
+      "sfxLabel": "YUM!",
+      "sfxType": "yay",
+      "caption": "Peace in the courtyard! Chacha shares a bunch of ripe bananas with the monkeys, and everyone enjoys a sunny summer feast.",
+      "bubbles": [
+        {
+          "speaker": "Chachi",
+          "role": "chachi",
+          "position": "right",
+          "text": "Next time just ask politely for bananas — and leave my Alphonso mangoes alone!"
+        },
+        {
+          "speaker": "Chacha Chaudhary",
+          "role": "chacha",
+          "position": "left",
+          "text": "A clever trick and a friendly treat solve every neighborhood mystery!"
+        }
+      ],
+      "audio": "assets/ep02/audio/naksh-05.mp3"
+    }
+  ]
+}
